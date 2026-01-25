@@ -31,13 +31,6 @@ This project sets up a basic Express.js application that uses Handlebars as the 
 - Set up a "public" directory and configured Express to serve static files from this folder.
 - Placed image files in the static directory and referenced them from Handlebars views to confirm static content serving.
 
-## Technologies Used
-
-- Node.js
-- Express.js
-- Express-Handlebars
-- CSS
-
 ## Usage
 
 1. Start the server:
