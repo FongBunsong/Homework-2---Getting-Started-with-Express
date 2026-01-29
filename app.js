@@ -13,7 +13,7 @@ app.use(express.static(__dirname + "/public"));
 router.route(app);
 
 app.use((req, res) => {
-  res.status(404).render("404");
+  res.status(404).render("404EXAMPLE404");
 });
 
 app.listen(port, () => {
